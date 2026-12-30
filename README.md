@@ -76,7 +76,7 @@ bg5:b3cde0
 <img src="https://raw.githubusercontent.com/PatrykSiutkowski/PatrykSiutkowski/output/github-contribution-grid-snake.svg" width=100%>
 </p>
 
-## Featured Repos
+## Featured Projects
 
 <!-- ![Carousel](https://raw.githubusercontent.com/PatrykSiutkowski/PatrykSiutkowski/main/assets/carousel.svg) -->
 
